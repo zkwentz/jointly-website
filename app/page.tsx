@@ -18,9 +18,9 @@ export default function Home() {
       {/* Hero Section */}
       <section className="relative overflow-hidden">
         {/* Background gradient */}
-        <div className="absolute inset-0 bg-gradient-to-br from-coral-50 via-white to-teal-50" />
-        <div className="absolute top-20 left-10 w-72 h-72 bg-coral-200 rounded-full mix-blend-multiply filter blur-3xl opacity-30 animate-float" />
-        <div className="absolute bottom-20 right-10 w-72 h-72 bg-teal-200 rounded-full mix-blend-multiply filter blur-3xl opacity-30 animate-float" style={{ animationDelay: '1s' }} />
+        <div className="absolute inset-0 bg-gradient-to-br from-pink-50 via-white to-purple-50" />
+        <div className="absolute top-20 left-10 w-72 h-72 bg-pink-200 rounded-full mix-blend-multiply filter blur-3xl opacity-30 animate-float" />
+        <div className="absolute bottom-20 right-10 w-72 h-72 bg-purple-200 rounded-full mix-blend-multiply filter blur-3xl opacity-30 animate-float" style={{ animationDelay: '1s' }} />
 
         <div className="relative max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-24 md:py-32">
           <div className="text-center">
@@ -103,8 +103,8 @@ export default function Home() {
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {/* Feature 1 */}
             <div className="feature-card p-8 rounded-2xl bg-gray-50 border border-gray-100">
-              <div className="w-14 h-14 rounded-xl bg-coral-100 flex items-center justify-center mb-6">
-                <Users className="w-7 h-7 text-coral-500" />
+              <div className="w-14 h-14 rounded-xl bg-pink-100 flex items-center justify-center mb-6">
+                <Users className="w-7 h-7 text-pink-500" />
               </div>
               <h3 className="text-xl font-semibold mb-3">Shared Budgets</h3>
               <p className="text-gray-600">
@@ -115,8 +115,8 @@ export default function Home() {
 
             {/* Feature 2 */}
             <div className="feature-card p-8 rounded-2xl bg-gray-50 border border-gray-100">
-              <div className="w-14 h-14 rounded-xl bg-teal-100 flex items-center justify-center mb-6">
-                <Smartphone className="w-7 h-7 text-teal-500" />
+              <div className="w-14 h-14 rounded-xl bg-purple-100 flex items-center justify-center mb-6">
+                <Smartphone className="w-7 h-7 text-purple-500" />
               </div>
               <h3 className="text-xl font-semibold mb-3">Personal Spending</h3>
               <p className="text-gray-600">
@@ -127,8 +127,8 @@ export default function Home() {
 
             {/* Feature 3 */}
             <div className="feature-card p-8 rounded-2xl bg-gray-50 border border-gray-100">
-              <div className="w-14 h-14 rounded-xl bg-coral-100 flex items-center justify-center mb-6">
-                <PieChart className="w-7 h-7 text-coral-500" />
+              <div className="w-14 h-14 rounded-xl bg-pink-100 flex items-center justify-center mb-6">
+                <PieChart className="w-7 h-7 text-pink-500" />
               </div>
               <h3 className="text-xl font-semibold mb-3">Beautiful Analytics</h3>
               <p className="text-gray-600">
@@ -139,8 +139,8 @@ export default function Home() {
 
             {/* Feature 4 */}
             <div className="feature-card p-8 rounded-2xl bg-gray-50 border border-gray-100">
-              <div className="w-14 h-14 rounded-xl bg-teal-100 flex items-center justify-center mb-6">
-                <Bell className="w-7 h-7 text-teal-500" />
+              <div className="w-14 h-14 rounded-xl bg-purple-100 flex items-center justify-center mb-6">
+                <Bell className="w-7 h-7 text-purple-500" />
               </div>
               <h3 className="text-xl font-semibold mb-3">Smart Widgets</h3>
               <p className="text-gray-600">
@@ -151,8 +151,8 @@ export default function Home() {
 
             {/* Feature 5 */}
             <div className="feature-card p-8 rounded-2xl bg-gray-50 border border-gray-100">
-              <div className="w-14 h-14 rounded-xl bg-coral-100 flex items-center justify-center mb-6">
-                <Gift className="w-7 h-7 text-coral-500" />
+              <div className="w-14 h-14 rounded-xl bg-pink-100 flex items-center justify-center mb-6">
+                <Gift className="w-7 h-7 text-pink-500" />
               </div>
               <h3 className="text-xl font-semibold mb-3">Gift Tracking</h3>
               <p className="text-gray-600">
@@ -163,8 +163,8 @@ export default function Home() {
 
             {/* Feature 6 */}
             <div className="feature-card p-8 rounded-2xl bg-gray-50 border border-gray-100">
-              <div className="w-14 h-14 rounded-xl bg-teal-100 flex items-center justify-center mb-6">
-                <TrendingUp className="w-7 h-7 text-teal-500" />
+              <div className="w-14 h-14 rounded-xl bg-purple-100 flex items-center justify-center mb-6">
+                <TrendingUp className="w-7 h-7 text-purple-500" />
               </div>
               <h3 className="text-xl font-semibold mb-3">Automatic Refills</h3>
               <p className="text-gray-600">
@@ -245,7 +245,7 @@ export default function Home() {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
             <div className="flex items-start space-x-4">
               <div className="flex-shrink-0">
-                <CheckCircle className="w-6 h-6 text-teal-500" />
+                <CheckCircle className="w-6 h-6 text-purple-500" />
               </div>
               <div>
                 <h3 className="font-semibold mb-1">End-to-End Encryption</h3>
@@ -258,7 +258,7 @@ export default function Home() {
 
             <div className="flex items-start space-x-4">
               <div className="flex-shrink-0">
-                <CheckCircle className="w-6 h-6 text-teal-500" />
+                <CheckCircle className="w-6 h-6 text-purple-500" />
               </div>
               <div>
                 <h3 className="font-semibold mb-1">No Data Selling</h3>
@@ -271,7 +271,7 @@ export default function Home() {
 
             <div className="flex items-start space-x-4">
               <div className="flex-shrink-0">
-                <CheckCircle className="w-6 h-6 text-teal-500" />
+                <CheckCircle className="w-6 h-6 text-purple-500" />
               </div>
               <div>
                 <h3 className="font-semibold mb-1">Apple Sign-In</h3>
@@ -284,7 +284,7 @@ export default function Home() {
 
             <div className="flex items-start space-x-4">
               <div className="flex-shrink-0">
-                <CheckCircle className="w-6 h-6 text-teal-500" />
+                <CheckCircle className="w-6 h-6 text-purple-500" />
               </div>
               <div>
                 <h3 className="font-semibold mb-1">No Bank Connections</h3>
@@ -299,7 +299,7 @@ export default function Home() {
       </section>
 
       {/* CTA Section */}
-      <section className="py-24 bg-gradient-to-br from-coral-500 to-teal-500">
+      <section className="py-24 bg-gradient-to-br from-pink-500 to-purple-500">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <Heart className="w-16 h-16 text-white/80 mx-auto mb-8" />
           <h2 className="text-3xl md:text-4xl font-bold text-white mb-6">

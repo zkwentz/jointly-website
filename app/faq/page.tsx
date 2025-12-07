@@ -180,7 +180,7 @@ export default function FAQ() {
         </div>
 
         {/* Contact CTA */}
-        <div className="mt-16 text-center p-8 bg-gradient-to-br from-coral-50 to-teal-50 rounded-2xl">
+        <div className="mt-16 text-center p-8 bg-gradient-to-br from-pink-50 to-purple-50 rounded-2xl">
           <h2 className="text-2xl font-bold mb-4">Still have questions?</h2>
           <p className="text-gray-600 mb-6">
             We&apos;re here to help! Reach out to our support team.

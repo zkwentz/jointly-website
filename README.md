@@ -50,10 +50,10 @@ vercel
 
 ### Colors
 
-The coral-teal gradient theme is defined in `tailwind.config.js`:
+The pink-purple gradient theme is defined in `tailwind.config.js`:
 
-- Coral: `#ff7366`
-- Teal: `#33bfb3`
+- Pink: `#ec4899`
+- Purple: `#8b5cf6`
 
 ### App Store Links
 

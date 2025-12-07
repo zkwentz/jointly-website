@@ -73,7 +73,7 @@ export default function Footer() {
             © {currentYear} Jointly. All rights reserved.
           </p>
           <p className="text-sm text-gray-400 flex items-center mt-4 md:mt-0">
-            Made with <Heart className="w-4 h-4 mx-1 text-coral-500" /> for couples everywhere
+            Made with <Heart className="w-4 h-4 mx-1 text-pink-500" /> for couples everywhere
           </p>
         </div>
       </div>
